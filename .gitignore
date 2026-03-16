@@ -1,0 +1,32 @@
+# /node_modules
+node_modules/
+
+# Lock files (optional)
+package-lock.json
+yarn.lock
+
+# Xcode
+ios/build/
+ios/Pods/
+*.xcworkspace
+*.xcuserdata
+
+# Android
+android/app/build/
+android/.gradle/
+*.apk
+
+# Metro
+.metro-health-check*
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
